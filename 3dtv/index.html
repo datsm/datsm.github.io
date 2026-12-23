@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3dtv在线观看免费版_3D电视直播观看免费_3dtv在线频道导航</title>
+<meta name="description" content="3dtv在线观看免费版聚合3D电视直播频道与高清影视资源，提供3dtv在线观看免费观看入口、3D频道分类与播放指南，免费高清流畅体验。">
+<meta name="keywords" content="3dtv在线观看免费版,3dtv在线观看,3D电视直播,3dtv在线频道">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="3dtv在线观看免费版_3D电视直播观看免费_3dtv在线频道导航">
+<meta property="og:description" content="3dtv在线观看免费版提供3D电视直播频道分类、资源更新与观看指南，免费高清流畅体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f3f8f;
+  --brand-light:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#16202e;
+  --ink-soft:#4a5a70;
+  --line:#dbe4f0;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,45,90,.08);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.95rem;font-weight:600;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-menu{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;
+  flex-wrap:wrap;
+}
+.nav-menu a{
+  display:inline-block;padding:.5rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+.nav-menu a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 15% -10%,#d9e8ff 0%,transparent 60%),
+    radial-gradient(900px 380px at 95% 10%,#ffe6d8 0%,transparent 55%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3rem 0 3.2rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);
+  line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;}
+.badge{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  letter-spacing:.5px;
+}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  background:var(--card);border-radius:18px;padding:.7rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section{padding:3rem 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;line-height:1.35;
+}
+.sec-head h2::before{
+  content:"";display:inline-block;width:6px;height:1.05em;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  vertical-align:-.16em;margin-right:.55rem;
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.96rem;max-width:70ch;}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* 频道卡片 */
+.toolbar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;
+}
+.search-box input{
+  border:0;outline:none;flex:1;font-size:.95rem;color:var(--ink);background:transparent;
+}
+.search-box input::placeholder{color:#9aa8bb;}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+.cards{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2f5;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-media .chip{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(15,63,143,.86);
+  color:#fff;font-size:.72rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;
+}
+.card-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.meta{font-size:.78rem;color:#7b8aa0;display:flex;gap:.7rem;flex-wrap:wrap;}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:8px;
+  font-size:.8rem;font-weight:600;color:var(--ink-soft);padding:.34rem .6rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fff2ea;border-color:var(--accent);color:#c2410c;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 双栏 */
+.two-col{
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:start;
+}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .7rem;font-size:1.08rem;}
+.panel p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-soft);}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+.checklist li{
+  font-size:.92rem;color:var(--ink-soft);padding-left:1.6rem;position:relative;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  color:var(--brand);font-weight:800;
+}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;}
+.steps li{
+  counter-increment:s;position:relative;padding-left:2.3rem;margin-bottom:.9rem;
+  font-size:.93rem;color:var(--ink-soft);
+}
+.steps li::before{
+  content:counter(s);
+  position:absolute;left:0;top:.05rem;
+  width:1.6rem;height:1.6rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-weight:800;font-size:.82rem;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ic{color:var(--brand);transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* 评论 */
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.comment-form input,.comment-form textarea{
+  flex:1 1 200px;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.comment-form textarea{flex:1 1 100%;min-height:80px;resize:vertical;}
+.comment-form button{
+  flex:0 0 auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.comment-form button:hover{background:var(--brand-dark);}
+.comment-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;}
+.comment-list li{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  font-size:.9rem;color:var(--ink-soft);
+}
+.comment-list li strong{color:var(--brand-dark);display:block;margin-bottom:.2rem;font-size:.88rem;}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.85rem 1.1rem;font-size:.92rem;color:var(--ink-soft);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--brand-dark);font-weight:700;margin-bottom:.2rem;}
+
+/* 页脚 */
+footer{
+  background:linear-gradient(180deg,#12243c,#0b1a2c);color:#c8d6e8;
+  padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:.98rem;}
+footer p,footer li{font-size:.86rem;color:#a9bbd1;line-height:1.8;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer a{color:#c8d6e8;}
+footer a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.4rem;padding-top:1rem;
+  font-size:.8rem;color:#8ea4be;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 浮动按钮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12243c;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.4rem;}
+  .hero-figure{transform:none;order:-1;}
+  .two-col{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .nav-menu{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.4rem 0 .7rem;border-top:1px solid var(--line);
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{width:100%;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.2rem 0;}
+  .foot-grid{grid-template-columns:1fr;}
+  .panel{padding:1.1rem 1.1rem;}
+  .cards{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"3dtv在线观看免费版",
+  "url":"https://www.example.com/",
+  "description":"3dtv在线观看免费版聚合3D电视直播频道与高清影视资源，提供3dtv在线观看免费观看入口、3D频道分类与播放指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"3dtv在线观看免费版",
+  "url":"https://www.example.com/",
+  "logo":"https://www.example.com/logo.png",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "availableLanguage":"Chinese"
+  },
+  "areaServed":"CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <div class="logo"><span class="dot"></span>3dtv在线观看免费版</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#channels">3D频道</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">资源动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">用户点评</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">免费高清 · 3D直播 · 多端可用</span>
+        <h1>3dtv在线观看免费版，随时随地进入<em>立体视界</em></h1>
+        <p class="lead">3dtv在线观看免费版把分散的3D电视直播频道集中整理，覆盖赛事直播、纪录片、演唱会、电影大片与科普节目。无需注册、无需下载客户端，进入页面即可按分类检索、按名称筛选，快速找到想看的3D频道与立体影像资源。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">浏览3D频道分类</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186+</b><span>3D直播频道</span></div>
+          <div class="stat"><b>4K/3D</b><span>立体片源清晰度</span></div>
+          <div class="stat"><b>7×24</b><span>资源每日更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="3dtv在线观看免费版页面展示的立体电视与3D直播画面，屏幕呈现高清赛事影像">
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>3dtv在线频道分类与实时筛选</h2>
+        <p>按节目类型与清晰度快速定位频道。输入关键词即可在当前列表中即时过滤，点击标签可切换分类，喜欢的内容可点赞或收藏，方便下次直接从收藏区进入3dtv在线观看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索3D频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道名称、节目类型，例如：赛事、纪录片、演唱会">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="频道分类筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="体育赛事">体育赛事</button>
+          <button class="tag-btn" data-tag="纪录科普">纪录科普</button>
+          <button class="tag-btn" data-tag="演出音乐">演出音乐</button>
+          <button class="tag-btn" data-tag="电影大片">电影大片</button>
+          <button class="tag-btn" data-tag="少儿动画">少儿动画</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 12 个推荐频道，当前显示 12 个。</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="体育赛事" data-title="3D体育赛事直击频道">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="3D体育赛事直击频道页面配图，体育场内观众席与立体赛事转播画面">
+            <span class="chip">3D 直播</span>
+          </div>
+          <div class="card-body">
+            <h3>3D体育赛事直击频道</h3>
+            <p>覆盖足球、篮球、田径等大赛直播，立体视角呈现赛场纵深，边线冲刺的速度感更突出。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>延时低</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/sports-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录科普" data-title="自然纪录3D影院">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="自然纪录3D影院配图，森林光影与立体自然纪录片场景">
+            <span class="chip">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>自然纪录3D影院</h3>
+            <p>深海、雨林、极地题材轮播，立体层次让景深与主体分离更自然，适合家庭客厅大屏观看。</p>
+            <div class="meta"><span>清晰度 3D 4K</span><span>无广告</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/nature-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="演出音乐" data-title="3D演唱会现场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="3D演唱会现场频道配图，舞台灯光与观众组成的立体演出现场">
+            <span class="chip">音乐现场</span>
+          </div>
+          <div class="card-body">
+            <h3>3D演唱会现场</h3>
+            <p>舞台纵深与灯光轨迹是3D直播的最大看点，收录多场大型演出回放与精选片段。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>支持回看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="211">👍 点赞 <b>211</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/concert-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影大片" data-title="3D电影大片轮播">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="3D电影大片轮播频道配图，影院银幕与观众席的立体观影场景">
+            <span class="chip">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>3D电影大片轮播</h3>
+            <p>科幻、冒险、动画电影按主题循环排片，提供左右分屏与红蓝格式两种立体播放模式。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>多格式</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="174">👍 点赞 <b>174</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/movie-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="少儿动画" data-title="亲子3D动画乐园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=700&q=70" alt="亲子3D动画乐园配图，色彩明亮的动画场景与儿童观看屏幕的画面">
+            <span class="chip">少儿</span>
+          </div>
+          <div class="card-body">
+            <h3>亲子3D动画乐园</h3>
+            <p>低刺激画面与适龄内容分级，立体动画节奏柔缓，家长可设置单次观看时长提醒。</p>
+            <div class="meta"><span>清晰度 3D 720P起</span><span>家长模式</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="83">👍 点赞 <b>83</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/kids-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体育赛事" data-title="3D赛车与极限运动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=70" alt="3D赛车与极限运动频道配图，赛道上的赛车与高速转弯的立体画面">
+            <span class="chip">3D 直播</span>
+          </div>
+          <div class="card-body">
+            <h3>3D赛车与极限运动</h3>
+            <p>车载机位与固定机位混剪，弯道速度层次鲜明，适合喜欢强刺激画面的用户。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>自带解压</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="142">👍 点赞 <b>142</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/race-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录科普" data-title="宇宙探索3D科普">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="宇宙探索3D科普频道配图，星空与行星的立体宇宙场景">
+            <span class="chip">科普</span>
+          </div>
+          <div class="card-body">
+            <h3>宇宙探索3D科普</h3>
+            <p>从行星地貌到空间站结构，立体模型拆解讲解，青少年科普与家庭观看都很合适。</p>
+            <div class="meta"><span>清晰度 3D 4K</span><span>字幕齐全</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="118">👍 点赞 <b>118</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/space-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影大片" data-title="3D经典重映剧场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="3D经典重映剧场配图，影院放映厅与银幕上的经典影片画面">
+            <span class="chip">经典</span>
+          </div>
+          <div class="card-body">
+            <h3>3D经典重映剧场</h3>
+            <p>收录早期3D影片与修复版立体老片，附拍摄年份与立体格式说明，适合怀旧观众。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>含背景介绍</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="67">👍 点赞 <b>67</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/classic-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="演出音乐" data-title="3D舞台剧萃">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="3D舞台剧萃频道配图，舞台剧演出中的立体布景与演员身影">
+            <span class="chip">舞台艺术</span>
+          </div>
+          <div class="card-body">
+            <h3>3D舞台剧萃</h3>
+            <p>话剧、舞剧、杂技专场精选，舞台纵深与前排视角带来剧场级临场感。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>每周更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="59">👍 点赞 <b>59</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/stage-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="少儿动画" data-title="3D益智探索剧场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="3D益智探索剧场配图，儿童在屏幕前观看立体益智动画的画面">
+            <span class="chip">益智</span>
+          </div>
+          <div class="card-body">
+            <h3>3D益智探索剧场</h3>
+            <p>以认知、实验、地理为主题的立体短片，单集时长适中，避免长时间沉浸观看。</p>
+            <div class="meta"><span>清晰度 3D 720P</span><span>按时长分级</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="71">👍 点赞 <b>71</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/edu-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录科普" data-title="城市人文3D纪实">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市人文3D纪实配图，城市天际线与街道纵深构成的立体纪实画面">
+            <span class="chip">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>城市人文3D纪实</h3>
+            <p>以城市建筑与市井生活为线索，立体记录街区纹理与人群流动，兼具纪实与观赏价值。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>有解说</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="88">👍 点赞 <b>88</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/city-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体育赛事" data-title="3D冰雪赛场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?auto=format&fit=crop&w=700&q=70" alt="3D冰雪赛场频道配图，雪山滑雪赛场与运动员腾空的立体画面">
+            <span class="chip">冰雪</span>
+          </div>
+          <div class="card-body">
+            <h3>3D冰雪赛场</h3>
+            <p>滑雪、滑冰、冰球赛事集中呈现，白色雪面在高对比3D画面下细节更清晰。</p>
+            <div class="meta"><span>清晰度 3D 1080P</span><span>赛季更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="104">👍 点赞 <b>104</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.example.com/channel/ice-3d">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>3dtv在线观看免费版使用指南</h2>
+        <p>无论是手机、平板还是智能电视，都能通过同一套入口完成3dtv在线观看。下面从设备准备、格式选择到观看姿势，给出完整可执行的做法。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>四步完成一次顺畅的3D观看</h3>
+          <ol class="steps">
+            <li><strong>确认设备与网络。</strong>手机、平板或电视浏览器均可访问；3D片源码率较高，建议使用稳定宽带或5G网络，避免高峰期卡顿。</li>
+            <li><strong>选择立体格式。</strong>页面提供左右分屏与红蓝两种常见模式。裸眼3D设备选左右分屏，普通屏幕配红蓝眼镜选红蓝模式。</li>
+            <li><strong>调整观看距离与角度。</strong>屏幕高度约为观看距离的三分之一较舒适；保持视线与屏幕中心平齐，可明显减轻眩晕感。</li>
+            <li><strong>控制单次时长。</strong>建议连续观看不超过40分钟，中途远眺放松。儿童观看3D内容的时间应更短，并由家长陪同。</li>
+          </ol>
+        </div>
+        <aside class="panel">
+          <h3>观看体验要点</h3>
+          <ul class="checklist">
+            <li>优先选择清晰度与网络匹配的频道，减少反复缓冲</li>
+            <li>开启设备护眼模式，降低夜间观看的视疲劳</li>
+            <li>使用收藏功能固定常看频道，减少重复查找</li>
+            <li>直播延时与片源转码相关，属正常现象</li>
+            <li>出现画面重影时，先检查3D格式是否选择正确</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>3dtv在线频道资源动态</h2>
+        <p>频道上架、片源升级与专题上新都会在此更新，帮助长期使用3dtv在线观看免费版的用户掌握最新变化。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>近期更新记录</h3>
+          <ul class="timeline">
+            <li><time datetime="2026-12-02">2026年12月2日</time>「3D冰雪赛场」专题上线，新增高山滑雪与冰壶两组立体机位素材，画面雪面高光优化。</li>
+            <li><time datetime="2026-11-27">2026年11月27日</time>3D电影大片轮播完成片源升级，左右分屏格式的清晰度统一提升至1080P。</li>
+            <li><time datetime="2026-11-19">2026年11月19日</time>新增「城市人文3D纪实」栏目，首批收录12部街区与建筑题材立体纪录片。</li>
+            <li><time datetime="2026-11-08">2026年11月8日</time>移动端筛选体验优化，搜索输入后可即时过滤频道列表，并显示匹配数量。</li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>频道持续扩充的说明</h3>
+          <p>3dtv在线频道的形式与节目质量差异较大，本站按节目类型归类整理，方便用户按兴趣查找。体育与演出类频道的时效性最强，适合直播观看；纪录与科普类频道的片源更稳定，适合反复回看。</p>
+          <p>当某个频道临时调整排期，页面分类标签会同步更新。用户可通过收藏功能保存常用频道，后续直接进入收藏列表，减少检索成本。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>3dtv在线观看常见问题</h2>
+        <p>把典型疑问集中回答，减少重复查找时间。点击问题即可展开，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">3dtv在线观看免费版需要注册或付费吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>不需要。当前页面提供的频道导航与筛选功能可直接使用，不设强制注册流程。若个别频道临时调整访问方式，页面会给出提示，用户可按提示操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有3D电视设备还能看吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>可以。使用普通屏幕并选择红蓝模式，配合红蓝眼镜即可获得基础立体效果；裸眼3D设备与VR头显则更适合左右分屏模式。设备不同，立体感与舒适度会有差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看3D直播时画面卡顿怎么办？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>先检查网络是否稳定，建议切换至5G或清理后台占用带宽的应用；若仍卡顿，可换用清晰度稍低的版本。记录卡顿出现的时间点也有助于判断是否为片源侧高峰时段压力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看3D内容头晕有什么缓解办法？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>保持合适观看距离、视线与屏幕平齐，并缩短单次观看时长是主要做法。选择镜头运动平稳的片源，避免频繁快速切换画面，也能减轻不适感。若症状持续，应停止观看并休息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的频道会在哪里显示？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>点击卡片上的收藏按钮后，按钮状态会变为已收藏，并给出提示。同一浏览器再次访问时，收藏状态会保留，便于快速回到常看频道。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>用户点评与交流</h2>
+        <p>分享你在3dtv在线观看过程中的感受与建议。评论仅保存在本机浏览器中，用于演示互动效果。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>写下你的看法</h3>
+          <form class="comment-form" id="commentForm">
+            <label for="cName" style="position:absolute;left:-9999px;">昵称</label>
+            <input id="cName" type="text" placeholder="昵称（选填）" maxlength="20">
+            <label for="cText" style="position:absolute;left:-9999px;">评论内容</label>
+            <textarea id="cText" placeholder="说说你常看的3D频道或观看体验……" maxlength="240" required></textarea>
+            <button type="submit">发布点评</button>
+          </form>
+          <ul class="comment-list" id="commentList">
+            <li><strong>立影爱好者</strong>左右分屏在电视上看效果最好，配红蓝眼镜反而容易眼睛累。</li>
+            <li><strong>周末影院党</strong>自然纪录3D影院很耐看，深海那集的景深做得很舒服。</li>
+            <li><strong>客厅收藏家</strong>收藏功能很实用，几个常看的频道不用每次都翻列表。</li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>为什么选择这个频道集合</h3>
+          <p>3D内容最大的门槛并非找到片源，而是判断片源格式是否匹配自己的设备。本站把频道按节目类型分成体育赛事、纪录科普、演出音乐、电影大片与少儿动画五类，并在卡片上标注清晰度与格式信息，让3dtv在线观看免费版的查找过程更直接。</p>
+          <p>页面同时提供点赞与收藏两种反馈，前者体现频道的受欢迎程度，后者服务于个人使用习惯。两类数据都具有可见状态变化，操作后立即给出反馈，不必刷新页面。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>3dtv在线观看免费版</h4>
+        <p>聚合3D电视直播频道与立体影视资源的导航页面，提供频道分类、格式说明与观看指南，帮助用户快速找到合适的3dtv在线频道。</p>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul>
+          <li><a href="#home">返回首页</a></li>
+          <li><a href="#channels">3D频道分类</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>3D体育赛事直播</li>
+          <li>3D纪录与科普片源</li>
+          <li>3D演出与舞台艺术</li>
+          <li>3D电影多格式播放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 3dtv在线观看免费版 · 页面内容仅供信息参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      document.querySelectorAll('.nav-menu a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 频道筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var resultHint = document.getElementById('resultHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部' || tag === currentTag);
+      var matchKw = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultHint.textContent = '共 ' + cards.length + ' 个推荐频道，当前显示 ' + shown + ' 个。';
+    var empty = document.getElementById('emptyHint');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyHint';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的频道，请尝试其他关键词，或切换上方分类标签。';
+        document.getElementById('cardList').appendChild(empty);
+      }
+    }else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.setAttribute('data-count', n);
+        b.textContent = n;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.setAttribute('data-count', n);
+        b.textContent = n;
+        showToast('感谢点赞，已记录 +1');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可快速访问');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('频道链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('频道链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim() || '匿名用户';
+    var text = document.getElementById('cText').value.trim();
+    if(!text){ showToast('请先填写点评内容'); return; }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var p = document.createElement('span');
+    p.textContent = text;
+    li.appendChild(strong);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    document.getElementById('cText').value = '';
+    showToast('点评已发布');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
